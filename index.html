@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Your Name, an aspiring front-end web developer.">
+    <title>onyx | Web Developer Portfolio</title>
+    <link rel="icon" type="image\onyx-mask.png" href="image\onyx-mask.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+  if (sessionStorage.getItem('introSeen')) {
+    document.documentElement.classList.add('no-intro');
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    if (document.querySelector('.splash')) {
+      sessionStorage.setItem('introSeen', 'yes');
+    } else {
+      document.documentElement.classList.add('no-intro');
+    }
+  });
+</script>
+</head>
+<body>
+   <div class="splash" aria-hidden="true">
+  <span class="splash-name brand"><img src="image\f363fe86-d994-47d9-b2ba-8db78ca3c2f0.png" alt="" class="brand-o"><span class="splash-rest">nyx</span></span>
+</div>
+    <header>
+        <nav class="navbar" aria-label="Main">
+            <a href="index.html" class="logo">
+                <img src="image\f363fe86-d994-47d9-b2ba-8db78ca3c2f0.png" alt="N@meless logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Hello, I'm <span>Your Name</span></h1>
+            <p>I'm an aspiring web developer with a passion for creating engaging and user-friendly websites.</p>
+        </section>
+        <section class="intro">
+            <h2>What I Do</h2>
+            <p>I specialize in front-end development, creating responsive and accessible websites that provide an excellent user experience.</p>
+            <a href="projects.html" class="btn">Explore My Work</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>
